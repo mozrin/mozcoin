@@ -1,0 +1,9 @@
+[package]
+name = "mozcoin"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+substrate = "0.9"
+dilithium = "0.1"   # placeholder for PQC lib
+sphincs = "0.1"     # placeholder for PQC lib
