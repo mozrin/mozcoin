@@ -4,6 +4,16 @@ version = "0.1.0"
 edition = "2021"
 
 [dependencies]
-substrate = "0.9"
-dilithium = "0.1"   # placeholder for PQC lib
-sphincs = "0.1"     # placeholder for PQC lib
+hex = "0.4"
+
+[lib]
+name = "mozcoin"
+path = "runtime/lib.rs"
+
+[[bin]]
+name = "node"
+path = "node/lib.rs"
+
+[[bin]]
+name = "cli"
+path = "wallet/cli.rs"
